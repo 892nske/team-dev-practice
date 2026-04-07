@@ -8,3 +8,10 @@ body {
 h1 {
     color: #333;
 }
+
+#about {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
